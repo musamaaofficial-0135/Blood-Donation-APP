@@ -1,0 +1,298 @@
+/* BloodConnect - Custom Streamlit styling */
+
+:root {
+    --bc-red: #dc2626;
+    --bc-red-dark: #991b1b;
+    --bc-ink: #172033;
+    --bc-muted: #64748b;
+    --bc-bg: #f8fafc;
+    --bc-border: #e8edf3;
+}
+
+.stApp {
+    background: var(--bc-bg);
+    color: var(--bc-ink);
+}
+
+[data-testid="stHeader"] {
+    background: rgba(248, 250, 252, 0.88);
+}
+
+[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #fff 0%, #fff7f7 100%);
+    border-right: 1px solid #f1dada;
+}
+
+[data-testid="stSidebar"] > div:first-child {
+    padding-top: 1.2rem;
+}
+
+.brand-block {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 8px 18px;
+}
+
+.brand-icon {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    border-radius: 15px;
+    background: #fee2e2;
+    font-size: 27px;
+}
+
+.brand-title {
+    color: var(--bc-red-dark);
+    font-size: 21px;
+    font-weight: 850;
+    letter-spacing: -0.7px;
+}
+
+.brand-subtitle {
+    color: var(--bc-muted);
+    font-size: 11px;
+    margin-top: 1px;
+}
+
+.sidebar-note {
+    background: #fff;
+    border: 1px solid #fee2e2;
+    border-radius: 14px;
+    padding: 14px;
+    color: #7f1d1d;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.page-heading {
+    padding: 10px 0 20px;
+}
+
+.page-heading h1 {
+    color: #172033;
+    font-size: clamp(1.8rem, 3vw, 2.65rem);
+    line-height: 1.15;
+    font-weight: 850;
+    letter-spacing: -1.2px;
+    margin: 0 0 8px;
+}
+
+.page-heading p {
+    color: #64748b;
+    font-size: 1rem;
+    margin: 0;
+}
+
+.metric-card {
+    background: #fff;
+    border: 1px solid var(--bc-border);
+    border-radius: 18px;
+    padding: 20px;
+    min-height: 142px;
+    box-shadow: 0 5px 18px rgba(15, 23, 42, 0.035);
+    transition: transform .2s ease, box-shadow .2s ease;
+    margin-bottom: 12px;
+}
+
+.metric-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(127, 29, 29, 0.09);
+}
+
+.metric-top {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.metric-icon {
+    width: 34px;
+    height: 34px;
+    display: grid;
+    place-items: center;
+    border-radius: 11px;
+    background: #fee2e2;
+    font-size: 18px;
+}
+
+.metric-label {
+    color: #64748b;
+    font-size: 13px;
+    font-weight: 650;
+}
+
+.metric-value {
+    color: #172033;
+    font-size: 32px;
+    font-weight: 850;
+    letter-spacing: -1px;
+    margin-top: 10px;
+}
+
+.metric-detail {
+    color: #94a3b8;
+    font-size: 11px;
+    margin-top: 2px;
+}
+
+.donor-card, .request-card {
+    background: #fff;
+    border: 1px solid var(--bc-border);
+    border-radius: 16px;
+    padding: 17px;
+    margin: 8px 0 12px;
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.035);
+    transition: border-color .2s ease, transform .2s ease;
+}
+
+.donor-card:hover, .request-card:hover {
+    border-color: #fca5a5;
+    transform: translateY(-2px);
+}
+
+.donor-card-head, .request-card-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.donor-name {
+    color: #172033;
+    font-weight: 800;
+    font-size: 16px;
+}
+
+.donor-location, .donor-meta, .request-meta {
+    color: #64748b;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.blood-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 43px;
+    padding: 7px 11px;
+    color: #b91c1c;
+    background: #fee2e2;
+    border: 1px solid #fecaca;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 850;
+}
+
+.donor-card-foot {
+    border-top: 1px solid #f1f5f9;
+    padding-top: 12px;
+    margin-top: 12px;
+}
+
+.contact-link {
+    display: inline-block;
+    color: #15803d !important;
+    background: #dcfce7;
+    border-radius: 9px;
+    padding: 7px 11px;
+    text-decoration: none !important;
+    font-size: 12px;
+    font-weight: 750;
+}
+
+.private-note {
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+.notice-card {
+    background: #fff7ed;
+    border: 1px solid #fed7aa;
+    border-left: 4px solid #ea580c;
+    border-radius: 13px;
+    padding: 16px 18px;
+    margin-top: 20px;
+    color: #9a3412;
+}
+
+.notice-card p {
+    margin: 5px 0 0;
+    color: #7c2d12;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.urgency-normal, .urgency-urgent, .urgency-critical {
+    font-size: 11px;
+    font-weight: 800;
+    border-radius: 99px;
+    padding: 5px 9px;
+}
+
+.urgency-normal {
+    color: #166534;
+    background: #dcfce7;
+}
+
+.urgency-urgent {
+    color: #9a3412;
+    background: #ffedd5;
+}
+
+.urgency-critical {
+    color: #991b1b;
+    background: #fee2e2;
+}
+
+.stButton > button, [data-testid="stFormSubmitButton"] > button {
+    border-radius: 10px;
+    border: 1px solid var(--bc-red);
+    background: var(--bc-red);
+    color: #fff;
+    font-weight: 750;
+    min-height: 42px;
+    transition: background .2s ease, transform .2s ease;
+}
+
+.stButton > button:hover, [data-testid="stFormSubmitButton"] > button:hover {
+    background: var(--bc-red-dark);
+    border-color: var(--bc-red-dark);
+    color: #fff;
+    transform: translateY(-1px);
+}
+
+.stTextInput input, .stTextArea textarea, .stNumberInput input {
+    border-radius: 10px;
+}
+
+[data-testid="stSelectbox"] > div > div {
+    border-radius: 10px;
+}
+
+[data-testid="stDataFrame"] {
+    border: 1px solid var(--bc-border);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+h2, h3 {
+    color: #172033;
+    letter-spacing: -0.35px;
+}
+
+@media (max-width: 700px) {
+    .metric-card {
+        padding: 15px;
+        min-height: 125px;
+    }
+    .metric-value {
+        font-size: 27px;
+    }
+    .page-heading h1 {
+        font-size: 1.8rem;
+    }
+}
